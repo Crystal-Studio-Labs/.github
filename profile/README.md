@@ -2,12 +2,6 @@
 
 ![Crystal Studio Labs](./banner.svg)
 
-![About Crystal Studio Labs](./about-card.svg)
-
-![Core Stack](./stack-card.svg)
-
-![Studio Activity](./activity-card.svg)
-
 [![Website](https://img.shields.io/badge/Website-crystal--studio--labs.github.io-030407?style=for-the-badge&logo=googlechrome&logoColor=white)](https://crystal-studio-labs.github.io/)
 [![GitHub](https://img.shields.io/badge/GitHub-Crystal--Studio--Labs-030407?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Crystal-Studio-Labs)
 [![Email](https://img.shields.io/badge/Email-connect.crystalstudio%40gmail.com-030407?style=for-the-badge&logo=gmail&logoColor=white)](mailto:connect.crystalstudio@gmail.com)
@@ -22,18 +16,21 @@
 
 ---
 
-### Core Domains
+### Core Stack & Activity
 
-- **AI & Machine Learning** — Applied ML pipelines, model integration, and inference tooling.
-- **Cybersecurity** — Defensive security utilities and hardened infrastructure.
-- **Web & DevOps** — Production web platforms, CI/CD automation, and cloud deployments.
-- **Linux Utilities** — Lightweight CLI tools and system utilities built for daily Linux workflows.
+<div align="center">
+
+![Core Stack](./stack-card.svg)
+
+![Studio Activity](./activity-card.svg)
+
+</div>
 
 ---
 
 ### Commissioned Engineering & Consulting
 
-We partner with organizations and teams on end-to-end software delivery with structured scoping, milestone execution, and formal invoicing.
+We partner with organizations and teams on end-to-end software delivery across **AI/ML**, **Cybersecurity**, **Web & DevOps**, **Cloud**, and **Linux Utilities**—with structured scoping, milestone execution, and formal invoicing.
 
 - **Scope & Quote Requests**: [crystal-studio-labs.github.io/#/connect](https://crystal-studio-labs.github.io/#/connect)
 - **Direct Email**: `connect.crystalstudio@gmail.com`
