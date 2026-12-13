@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="280" viewBox="0 0 900 280" fill="none">
+  <style>
+    @keyframes pulseGlow {
+      0%, 100% { opacity: 0.55; }
+      50% { opacity: 0.95; }
+    }
+    @keyframes shimmer {
+      0% { transform: translateX(-180px); }
+      100% { transform: translateX(980px); }
+    }
+    .orb { animation: pulseGlow 5s ease-in-out infinite; }
+    .beam { animation: shimmer 7s ease-in-out infinite; }
+  </style>
+
+  <defs>
+    <radialGradient id="orbBlue" cx="20%" cy="20%" r="55%">
+      <stop offset="0%" stop-color="rgba(255,255,255,0.14)"/>
+      <stop offset="100%" stop-color="rgba(3,4,7,0)"/>
+    </radialGradient>
+    <radialGradient id="orbPurple" cx="85%" cy="80%" r="50%">
+      <stop offset="0%" stop-color="rgba(168,85,247,0.22)"/>
+      <stop offset="60%" stop-color="rgba(59,130,246,0.08)"/>
+      <stop offset="100%" stop-color="rgba(3,4,7,0)"/>
+    </radialGradient>
+    <linearGradient id="prism" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="55%" stop-color="#93C5FD"/>
+      <stop offset="100%" stop-color="#A855F7"/>
+    </linearGradient>
+    <linearGradient id="sweep" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="rgba(255,255,255,0)"/>
+      <stop offset="50%" stop-color="rgba(255,255,255,0.07)"/>
+      <stop offset="100%" stop-color="rgba(255,255,255,0)"/>
+    </linearGradient>
+    <clipPath id="cardClip">
+      <rect x="20" y="20" width="860" height="240" rx="26"/>
+    </clipPath>
+  </defs>
+
+  <!-- Obsidian Canvas -->
+  <rect width="900" height="280" rx="28" fill="#030407"/>
+  <rect class="orb" width="900" height="280" rx="28" fill="url(#orbBlue)"/>
+  <rect class="orb" width="900" height="280" rx="28" fill="url(#orbPurple)"/>
+
+  <!-- Frosted Glass Card -->
+  <rect x="20" y="20" width="860" height="240" rx="26" fill="rgba(14,15,20,0.72)" stroke="rgba(255,255,255,0.2)" stroke-width="1.2"/>
+  <line x1="46" y1="21" x2="854" y2="21" stroke="rgba(255,255,255,0.35)" stroke-width="1"/>
+
+  <!-- Subtle Shimmer Sweep -->
+  <g clip-path="url(#cardClip)">
+    <rect class="beam" x="0" y="20" width="160" height="240" fill="url(#sweep)"/>
+  </g>
+
+  <!-- Refractive Prism Logo -->
+  <g transform="translate(56, 66)">
+    <rect width="68" height="68" rx="18" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.24)" stroke-width="1.2"/>
+    <path d="M34 13L52 24V46L34 57L16 46V24L34 13Z" stroke="#FFFFFF" stroke-width="2.4" stroke-linejoin="round"/>
+    <path d="M34 13V35M34 35L52 46M34 35L16 46" stroke="url(#prism)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Studio Title & Tagline -->
+  <text x="148" y="96" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, Inter, sans-serif" font-size="34" font-weight="800" letter-spacing="-0.8">Crystal Studio Labs</text>
+  <text x="148" y="128" fill="rgba(255,255,255,0.72)" font-family="-apple-system, BlinkMacSystemFont, Inter, sans-serif" font-size="16" font-weight="500">AI/ML Engineering · Commissioned Software · Open-Source Experiments</text>
+
+  <!-- Domain Pills -->
+  <g transform="translate(56, 178)">
+    <rect x="0" y="0" width="94" height="32" rx="16" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.16)"/>
+    <text x="47" y="20" text-anchor="middle" fill="#FFFFFF" font-family="monospace" font-size="12" font-weight="600">AI / ML</text>
+
+    <rect x="106" y="0" width="136" height="32" rx="16" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.16)"/>
+    <text x="174" y="20" text-anchor="middle" fill="#FFFFFF" font-family="monospace" font-size="12" font-weight="600">CYBERSECURITY</text>
+
+    <rect x="254" y="0" width="136" height="32" rx="16" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.16)"/>
+    <text x="322" y="20" text-anchor="middle" fill="#FFFFFF" font-family="monospace" font-size="12" font-weight="600">CLOUD &amp; DEVOPS</text>
+
+    <rect x="402" y="0" width="90" height="32" rx="16" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.16)"/>
+    <text x="447" y="20" text-anchor="middle" fill="#FFFFFF" font-family="monospace" font-size="12" font-weight="600">LINUX</text>
+  </g>
+</svg>

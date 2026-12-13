@@ -1,8 +1,6 @@
 <div align="center">
 
-# Crystal Studio Labs
-
-**AI/ML Engineering · Commissioned Software · Open-Source Experiments**
+![Crystal Studio Labs](./banner.svg)
 
 [![Website](https://img.shields.io/badge/Website-crystal--studio--labs.github.io-030407?style=for-the-badge&logo=googlechrome&logoColor=white)](https://crystal-studio-labs.github.io/)
 [![GitHub](https://img.shields.io/badge/GitHub-Crystal--Studio--Labs-030407?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Crystal-Studio-Labs)
