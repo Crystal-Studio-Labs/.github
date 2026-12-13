@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="240" viewBox="0 0 860 240" fill="none">
+  <style>
+    @keyframes ringPulse {
+      0%, 100% { opacity: 0.45; transform: scale(1); }
+      50% { opacity: 0.9; transform: scale(1.03); }
+    }
+    .ring { transform-origin: 730px 120px; animation: ringPulse 4.5s ease-in-out infinite; }
+  </style>
+  <defs>
+    <linearGradient id="prismGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="55%" stop-color="#60A5FA"/>
+      <stop offset="100%" stop-color="#A855F7"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="860" height="240" rx="24" fill="#030407"/>
+  <rect x="1" y="1" width="858" height="238" rx="23" fill="rgba(14,15,20,0.78)" stroke="rgba(255,255,255,0.18)" stroke-width="1.2"/>
+  <line x1="28" y1="2" x2="832" y2="2" stroke="rgba(255,255,255,0.3)" stroke-width="1"/>
+
+  <text x="36" y="42" fill="#A855F7" font-family="monospace" font-size="12" font-weight="700" letter-spacing="1.4">&gt; ABOUT // FOUNDER &amp; STUDIO</text>
+  <text x="36" y="82" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, Inter, sans-serif" font-size="28" font-weight="800" letter-spacing="-0.6">Shuvransu Sekhar Sahoo</text>
+  <text x="36" y="110" fill="rgba(255,255,255,0.72)" font-family="-apple-system, BlinkMacSystemFont, Inter, sans-serif" font-size="15">AI/ML Student &amp; Founder · Crystal Studio Labs (1–5 Employees)</text>
+  <text x="36" y="136" fill="rgba(255,255,255,0.56)" font-family="-apple-system, BlinkMacSystemFont, Inter, sans-serif" font-size="14">Hybrid private studio for commissioned engineering &amp; open-source R&amp;D.</text>
+
+  <g transform="translate(36, 168)">
+    <rect x="0" y="0" width="90" height="30" rx="15" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.16)"/>
+    <text x="45" y="19" text-anchor="middle" fill="#FFFFFF" font-family="monospace" font-size="11" font-weight="600">AI / ML</text>
+
+    <rect x="100" y="0" width="128" height="30" rx="15" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.16)"/>
+    <text x="164" y="19" text-anchor="middle" fill="#FFFFFF" font-family="monospace" font-size="11" font-weight="600">CYBERSECURITY</text>
+
+    <rect x="238" y="0" width="128" height="30" rx="15" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.16)"/>
+    <text x="302" y="19" text-anchor="middle" fill="#FFFFFF" font-family="monospace" font-size="11" font-weight="600">CLOUD &amp; DEVOPS</text>
+
+    <rect x="376" y="0" width="84" height="30" rx="15" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.16)"/>
+    <text x="418" y="19" text-anchor="middle" fill="#FFFFFF" font-family="monospace" font-size="11" font-weight="600">LINUX</text>
+  </g>
+
+  <!-- Right Refractive Emblem -->
+  <circle class="ring" cx="730" cy="120" r="64" stroke="url(#prismGrad)" stroke-width="1.5" fill="rgba(255,255,255,0.03)"/>
+  <g transform="translate(696, 86)">
+    <path d="M34 8L58 22V48L34 62L10 48V22L34 8Z" stroke="#FFFFFF" stroke-width="2.4" stroke-linejoin="round"/>
+    <path d="M34 8V35M34 35L58 48M34 35L10 48" stroke="url(#prismGrad)" stroke-width="2.2" stroke-linecap="round"/>
+  </g>
+</svg>

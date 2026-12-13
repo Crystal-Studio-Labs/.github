@@ -2,6 +2,12 @@
 
 ![Crystal Studio Labs](./banner.svg)
 
+![About Crystal Studio Labs](./about-card.svg)
+
+![Core Stack](./stack-card.svg)
+
+![Studio Activity](./activity-card.svg)
+
 [![Website](https://img.shields.io/badge/Website-crystal--studio--labs.github.io-030407?style=for-the-badge&logo=googlechrome&logoColor=white)](https://crystal-studio-labs.github.io/)
 [![GitHub](https://img.shields.io/badge/GitHub-Crystal--Studio--Labs-030407?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Crystal-Studio-Labs)
 [![Email](https://img.shields.io/badge/Email-connect.crystalstudio%40gmail.com-030407?style=for-the-badge&logo=gmail&logoColor=white)](mailto:connect.crystalstudio@gmail.com)
