@@ -159,7 +159,7 @@
 
     <!-- Legend -->
     <g transform="translate(18, 108)">
-      <text x="0" y="10" fill="rgba(255,255,255,0.48)" font-family="'SF Mono', ui-monospace, monospace" font-size="10.5">4 CORE CONTRIBUTORS · ACTIVE WEEKLY CADENCE</text>
+      <text x="0" y="10" fill="rgba(255,255,255,0.48)" font-family="'SF Mono', ui-monospace, monospace" font-size="10.5">HYBRID LAB CADENCE · PRIVATE + OPEN SOURCE</text>
       <g transform="translate(384, 0)">
         <text x="0" y="10" fill="rgba(255,255,255,0.5)" font-family="'SF Mono', ui-monospace, monospace" font-size="10">Less</text>
         <rect x="32" y="1" width="10" height="10" rx="2.5" fill="rgba(255,255,255,0.08)"/>

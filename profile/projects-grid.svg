@@ -1,67 +1,76 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="290" viewBox="0 0 900 290" fill="none">
+  <style>
+    @keyframes rimTravel {
+      0% { stroke-dashoffset: 0; }
+      100% { stroke-dashoffset: -2360; }
+    }
+    @keyframes dotPulse {
+      0%, 100% { opacity: 0.55; }
+      50% { opacity: 1; }
+    }
+    .liquid-rim { stroke-dasharray: 240 2120; animation: rimTravel 8.5s linear infinite; }
+    .live-dot { animation: dotPulse 2.8s ease-in-out infinite; }
+  </style>
   <defs>
-    <linearGradient id="rimTop" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="rgba(255,255,255,0)"/>
-      <stop offset="30%" stop-color="rgba(255,255,255,0.38)"/>
-      <stop offset="70%" stop-color="rgba(255,255,255,0.38)"/>
-      <stop offset="100%" stop-color="rgba(255,255,255,0)"/>
+    <linearGradient id="rimHighlight" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="50%" stop-color="#60A5FA"/>
+      <stop offset="100%" stop-color="#A855F7"/>
     </linearGradient>
   </defs>
 
-  <!-- Obsidian Canvas -->
   <rect width="900" height="290" rx="24" fill="#030407"/>
-  <rect x="1" y="1" width="898" height="288" rx="23" fill="rgba(14,15,20,0.78)" stroke="rgba(255,255,255,0.18)" stroke-width="1.2"/>
-  <line x1="40" y1="1.5" x2="860" y2="1.5" stroke="url(#rimTop)" stroke-width="1"/>
+  <rect x="1" y="1" width="898" height="288" rx="23" fill="rgba(14,15,20,0.78)" stroke="rgba(255,255,255,0.16)" stroke-width="1.2"/>
+  <rect class="liquid-rim" x="1" y="1" width="898" height="288" rx="23" stroke="url(#rimHighlight)" stroke-width="1.5"/>
 
-  <!-- Header -->
-  <text x="34" y="38" fill="#60A5FA" font-family="'SF Mono', ui-monospace, monospace" font-size="12" font-weight="700" letter-spacing="1.2">$ git launchpad --flagship</text>
-  <text x="866" y="38" text-anchor="end" fill="rgba(255,255,255,0.52)" font-family="'SF Mono', ui-monospace, monospace" font-size="11">PROJECTS.LIST // OPEN SOURCE</text>
+  <text x="34" y="38" fill="#60A5FA" font-family="'SF Mono', ui-monospace, monospace" font-size="12" font-weight="700" letter-spacing="1.2">$ git launchpad --spotlight</text>
+  <text x="866" y="38" text-anchor="end" fill="rgba(255,255,255,0.52)" font-family="'SF Mono', ui-monospace, monospace" font-size="11">ACTIVE RELEASES &amp; LAB BUILDS</text>
 
-  <!-- Project 1: MenuForge -->
+  <!-- Project 1: MenuForge (Released) -->
   <g transform="translate(34, 58)">
-    <rect width="406" height="98" rx="16" fill="rgba(255,255,255,0.04)" stroke="rgba(96,165,250,0.32)" stroke-width="1"/>
+    <rect width="406" height="98" rx="16" fill="rgba(255,255,255,0.04)" stroke="rgba(96,165,250,0.34)" stroke-width="1"/>
     <text x="20" y="28" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="15.5" font-weight="700">MenuForge</text>
-    <rect x="330" y="13" width="58" height="20" rx="10" fill="rgba(96,165,250,0.14)" stroke="rgba(96,165,250,0.35)"/>
-    <text x="359" y="26.5" text-anchor="middle" fill="#93C5FD" font-family="'SF Mono', ui-monospace, monospace" font-size="10" font-weight="700">★ 8</text>
+    <rect x="308" y="13" width="80" height="20" rx="10" fill="rgba(96,165,250,0.14)" stroke="rgba(96,165,250,0.38)"/>
+    <text x="348" y="26.5" text-anchor="middle" fill="#93C5FD" font-family="'SF Mono', ui-monospace, monospace" font-size="9.5" font-weight="700">RELEASED</text>
     <text x="20" y="50" fill="rgba(255,255,255,0.68)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5">Universal Linux .desktop entry generator &amp; launcher</text>
     <text x="20" y="67" fill="rgba(255,255,255,0.68)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5">with GameMode, MangoHud, Gamescope &amp; NVIDIA Prime.</text>
-    <circle cx="25" cy="84" r="4" fill="#60A5FA"/>
-    <text x="36" y="87.5" fill="rgba(255,255,255,0.58)" font-family="'SF Mono', ui-monospace, monospace" font-size="10.5">Shell · Linux Utilities</text>
+    <circle class="live-dot" cx="25" cy="84" r="4" fill="#60A5FA"/>
+    <text x="36" y="87.5" fill="rgba(255,255,255,0.58)" font-family="'SF Mono', ui-monospace, monospace" font-size="10.5">Shell · ★ 8 · Linux Utilities</text>
   </g>
 
-  <!-- Project 2: InkMD -->
+  <!-- Project 2: InkMD (In Development) -->
   <g transform="translate(460, 58)">
-    <rect width="406" height="98" rx="16" fill="rgba(255,255,255,0.04)" stroke="rgba(168,85,247,0.32)" stroke-width="1"/>
+    <rect width="406" height="98" rx="16" fill="rgba(255,255,255,0.04)" stroke="rgba(168,85,247,0.34)" stroke-width="1"/>
     <text x="20" y="28" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="15.5" font-weight="700">InkMD</text>
-    <rect x="314" y="13" width="74" height="20" rx="10" fill="rgba(168,85,247,0.14)" stroke="rgba(168,85,247,0.35)"/>
-    <text x="351" y="26.5" text-anchor="middle" fill="#D8B4FE" font-family="'SF Mono', ui-monospace, monospace" font-size="10" font-weight="700">CROSS-OS</text>
+    <rect x="308" y="13" width="80" height="20" rx="10" fill="rgba(168,85,247,0.14)" stroke="rgba(168,85,247,0.38)"/>
+    <text x="348" y="26.5" text-anchor="middle" fill="#D8B4FE" font-family="'SF Mono', ui-monospace, monospace" font-size="9.5" font-weight="700">ACTIVE DEV</text>
     <text x="20" y="50" fill="rgba(255,255,255,0.68)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5">Local-first Markdown workspace for Web, Linux, Windows</text>
     <text x="20" y="67" fill="rgba(255,255,255,0.68)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5">&amp; Android with KaTeX, Mermaid &amp; Google Drive sync.</text>
-    <circle cx="25" cy="84" r="4" fill="#A855F7"/>
+    <circle class="live-dot" cx="25" cy="84" r="4" fill="#A855F7"/>
     <text x="36" y="87.5" fill="rgba(255,255,255,0.58)" font-family="'SF Mono', ui-monospace, monospace" font-size="10.5">Dart · Flutter 3 · React 19</text>
   </g>
 
-  <!-- Project 3: Orion-Net -->
+  <!-- Project 3: Orion-Net (Lab Build) -->
   <g transform="translate(34, 170)">
     <rect width="406" height="98" rx="16" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.16)" stroke-width="1"/>
     <text x="20" y="28" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="15.5" font-weight="700">Orion-Net</text>
-    <rect x="330" y="13" width="58" height="20" rx="10" fill="rgba(255,255,255,0.08)" stroke="rgba(255,255,255,0.22)"/>
-    <text x="359" y="26.5" text-anchor="middle" fill="#FFFFFF" font-family="'SF Mono', ui-monospace, monospace" font-size="10" font-weight="700">★ 2</text>
+    <rect x="308" y="13" width="80" height="20" rx="10" fill="rgba(255,255,255,0.08)" stroke="rgba(255,255,255,0.24)"/>
+    <text x="348" y="26.5" text-anchor="middle" fill="#FFFFFF" font-family="'SF Mono', ui-monospace, monospace" font-size="9.5" font-weight="700">LAB R&amp;D</text>
     <text x="20" y="50" fill="rgba(255,255,255,0.68)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5">Decentralized encrypted chat system with ephemeral</text>
     <text x="20" y="67" fill="rgba(255,255,255,0.68)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5">rooms, hub-based discovery &amp; real-time TUI interfaces.</text>
-    <circle cx="25" cy="84" r="4" fill="#FFFFFF"/>
-    <text x="36" y="87.5" fill="rgba(255,255,255,0.58)" font-family="'SF Mono', ui-monospace, monospace" font-size="10.5">Python · Security · TUI</text>
+    <circle class="live-dot" cx="25" cy="84" r="4" fill="#FFFFFF"/>
+    <text x="36" y="87.5" fill="rgba(255,255,255,0.58)" font-family="'SF Mono', ui-monospace, monospace" font-size="10.5">Python · ★ 2 · Security &amp; TUI</text>
   </g>
 
-  <!-- Project 4: Argus -->
+  <!-- Project 4: Argus (Active Dev) -->
   <g transform="translate(460, 170)">
     <rect width="406" height="98" rx="16" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.16)" stroke-width="1"/>
     <text x="20" y="28" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="15.5" font-weight="700">Argus</text>
-    <rect x="314" y="13" width="74" height="20" rx="10" fill="rgba(96,165,250,0.14)" stroke="rgba(96,165,250,0.35)"/>
-    <text x="351" y="26.5" text-anchor="middle" fill="#93C5FD" font-family="'SF Mono', ui-monospace, monospace" font-size="10" font-weight="700">CI GUARD</text>
+    <rect x="308" y="13" width="80" height="20" rx="10" fill="rgba(96,165,250,0.14)" stroke="rgba(96,165,250,0.38)"/>
+    <text x="348" y="26.5" text-anchor="middle" fill="#93C5FD" font-family="'SF Mono', ui-monospace, monospace" font-size="9.5" font-weight="700">ACTIVE DEV</text>
     <text x="20" y="50" fill="rgba(255,255,255,0.68)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5">3-stage AI code reviewer &amp; architecture guardian for</text>
     <text x="20" y="67" fill="rgba(255,255,255,0.68)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5">GitHub Actions with Mermaid topology &amp; debt checks.</text>
-    <circle cx="25" cy="84" r="4" fill="#60A5FA"/>
+    <circle class="live-dot" cx="25" cy="84" r="4" fill="#60A5FA"/>
     <text x="36" y="87.5" fill="rgba(255,255,255,0.58)" font-family="'SF Mono', ui-monospace, monospace" font-size="10.5">GitHub Actions · Gemini / OpenAI</text>
   </g>
 </svg>

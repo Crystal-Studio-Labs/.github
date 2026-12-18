@@ -1,59 +1,69 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="124" viewBox="0 0 900 124" fill="none">
+  <style>
+    @keyframes rimGlint {
+      0% { stroke-dashoffset: 0; }
+      100% { stroke-dashoffset: -660; }
+    }
+    @keyframes barBreathe {
+      0%, 100% { opacity: 0.72; }
+      50% { opacity: 1; }
+    }
+    .glint { stroke-dasharray: 90 570; animation: rimGlint 5.5s linear infinite; }
+    .bar { animation: barBreathe 3.2s ease-in-out infinite; }
+  </style>
   <defs>
-    <linearGradient id="rimTop" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="rgba(255,255,255,0)"/>
-      <stop offset="30%" stop-color="rgba(255,255,255,0.35)"/>
-      <stop offset="70%" stop-color="rgba(255,255,255,0.35)"/>
-      <stop offset="100%" stop-color="rgba(255,255,255,0)"/>
+    <linearGradient id="glintGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="50%" stop-color="#60A5FA"/>
+      <stop offset="100%" stop-color="#A855F7"/>
     </linearGradient>
   </defs>
 
-  <!-- 4-Tile Bento Signal Row (GitSkins Profile Signal style) -->
-  <!-- Tile 1 -->
+  <!-- Tile 1: Studio Scale (No exact member count) -->
   <g transform="translate(0, 4)">
     <rect width="213" height="116" rx="18" fill="#030407" stroke="rgba(255,255,255,0.16)" stroke-width="1.1"/>
     <rect x="1" y="1" width="211" height="114" rx="17" fill="rgba(14,15,20,0.78)"/>
-    <line x1="24" y1="1.5" x2="189" y2="1.5" stroke="url(#rimTop)" stroke-width="1"/>
-    <text x="20" y="28" fill="rgba(255,255,255,0.50)" font-family="'SF Mono', ui-monospace, monospace" font-size="10" font-weight="700" letter-spacing="1">CORE TEAM</text>
-    <text x="20" y="64" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="24" font-weight="800">4 Members</text>
-    <text x="20" y="84" fill="#93C5FD" font-family="'SF Mono', ui-monospace, monospace" font-size="10.5">1–5 Employees</text>
+    <rect class="glint" x="1" y="1" width="211" height="114" rx="17" stroke="url(#glintGrad)" stroke-width="1.2"/>
+    <text x="20" y="28" fill="rgba(255,255,255,0.50)" font-family="'SF Mono', ui-monospace, monospace" font-size="10" font-weight="700" letter-spacing="1">STUDIO SCALE</text>
+    <text x="20" y="64" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="24" font-weight="800">1–5 Team</text>
+    <text x="20" y="84" fill="#93C5FD" font-family="'SF Mono', ui-monospace, monospace" font-size="10.5">Focused Collective</text>
     <rect x="20" y="96" width="173" height="4" rx="2" fill="rgba(255,255,255,0.08)"/>
-    <rect x="20" y="96" width="138" height="4" rx="2" fill="#60A5FA"/>
+    <rect class="bar" x="20" y="96" width="138" height="4" rx="2" fill="#60A5FA"/>
   </g>
 
-  <!-- Tile 2 -->
+  <!-- Tile 2: Operating Model -->
   <g transform="translate(229, 4)">
     <rect width="213" height="116" rx="18" fill="#030407" stroke="rgba(255,255,255,0.16)" stroke-width="1.1"/>
     <rect x="1" y="1" width="211" height="114" rx="17" fill="rgba(14,15,20,0.78)"/>
-    <line x1="24" y1="1.5" x2="189" y2="1.5" stroke="url(#rimTop)" stroke-width="1"/>
-    <text x="20" y="28" fill="rgba(255,255,255,0.50)" font-family="'SF Mono', ui-monospace, monospace" font-size="10" font-weight="700" letter-spacing="1">PUBLIC COMMONS</text>
-    <text x="20" y="64" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="24" font-weight="800">18+ Repos</text>
-    <text x="20" y="84" fill="#D8B4FE" font-family="'SF Mono', ui-monospace, monospace" font-size="10.5">Open-Source Tools</text>
+    <rect class="glint" x="1" y="1" width="211" height="114" rx="17" stroke="url(#glintGrad)" stroke-width="1.2"/>
+    <text x="20" y="28" fill="rgba(255,255,255,0.50)" font-family="'SF Mono', ui-monospace, monospace" font-size="10" font-weight="700" letter-spacing="1">ARCHITECTURE</text>
+    <text x="20" y="64" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="24" font-weight="800">Hybrid</text>
+    <text x="20" y="84" fill="#D8B4FE" font-family="'SF Mono', ui-monospace, monospace" font-size="10.5">Private Core + OSS</text>
     <rect x="20" y="96" width="173" height="4" rx="2" fill="rgba(255,255,255,0.08)"/>
-    <rect x="20" y="96" width="152" height="4" rx="2" fill="#A855F7"/>
+    <rect class="bar" x="20" y="96" width="154" height="4" rx="2" fill="#A855F7"/>
   </g>
 
-  <!-- Tile 3 -->
+  <!-- Tile 3: Open-Source Lab -->
   <g transform="translate(458, 4)">
     <rect width="213" height="116" rx="18" fill="#030407" stroke="rgba(255,255,255,0.16)" stroke-width="1.1"/>
     <rect x="1" y="1" width="211" height="114" rx="17" fill="rgba(14,15,20,0.78)"/>
-    <line x1="24" y1="1.5" x2="189" y2="1.5" stroke="url(#rimTop)" stroke-width="1"/>
-    <text x="20" y="28" fill="rgba(255,255,255,0.50)" font-family="'SF Mono', ui-monospace, monospace" font-size="10" font-weight="700" letter-spacing="1">ARCHITECTURE</text>
-    <text x="20" y="64" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="24" font-weight="800">Hybrid</text>
-    <text x="20" y="84" fill="rgba(255,255,255,0.70)" font-family="'SF Mono', ui-monospace, monospace" font-size="10.5">Private Core + OSS</text>
+    <rect class="glint" x="1" y="1" width="211" height="114" rx="17" stroke="url(#glintGrad)" stroke-width="1.2"/>
+    <text x="20" y="28" fill="rgba(255,255,255,0.50)" font-family="'SF Mono', ui-monospace, monospace" font-size="10" font-weight="700" letter-spacing="1">PUBLIC LAB</text>
+    <text x="20" y="64" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="24" font-weight="800">Active R&amp;D</text>
+    <text x="20" y="84" fill="rgba(255,255,255,0.72)" font-family="'SF Mono', ui-monospace, monospace" font-size="10.5">Tools &amp; Prototypes</text>
     <rect x="20" y="96" width="173" height="4" rx="2" fill="rgba(255,255,255,0.08)"/>
-    <rect x="20" y="96" width="160" height="4" rx="2" fill="#FFFFFF"/>
+    <rect class="bar" x="20" y="96" width="146" height="4" rx="2" fill="#FFFFFF"/>
   </g>
 
-  <!-- Tile 4 -->
+  <!-- Tile 4: Engagement -->
   <g transform="translate(687, 4)">
     <rect width="213" height="116" rx="18" fill="#030407" stroke="rgba(255,255,255,0.16)" stroke-width="1.1"/>
     <rect x="1" y="1" width="211" height="114" rx="17" fill="rgba(14,15,20,0.78)"/>
-    <line x1="24" y1="1.5" x2="189" y2="1.5" stroke="url(#rimTop)" stroke-width="1"/>
+    <rect class="glint" x="1" y="1" width="211" height="114" rx="17" stroke="url(#glintGrad)" stroke-width="1.2"/>
     <text x="20" y="28" fill="rgba(255,255,255,0.50)" font-family="'SF Mono', ui-monospace, monospace" font-size="10" font-weight="700" letter-spacing="1">ENGAGEMENT</text>
     <text x="20" y="64" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="24" font-weight="800">Consulting</text>
     <text x="20" y="84" fill="#93C5FD" font-family="'SF Mono', ui-monospace, monospace" font-size="10.5">Milestone Delivery</text>
     <rect x="20" y="96" width="173" height="4" rx="2" fill="rgba(255,255,255,0.08)"/>
-    <rect x="20" y="96" width="145" height="4" rx="2" fill="#60A5FA"/>
+    <rect class="bar" x="20" y="96" width="150" height="4" rx="2" fill="#60A5FA"/>
   </g>
 </svg>

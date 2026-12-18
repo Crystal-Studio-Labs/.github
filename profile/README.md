@@ -25,12 +25,12 @@
 
 ## About the Studio
 
-**Crystal Studio Labs** is an independent developer studio and engineering collective (**4 core members**, **1–5 employees**) founded by **Shuvransu Sekhar Sahoo**. We design and ship production software across **AI/ML**, **Cybersecurity**, **Full-Stack Web & Native Apps**, **Cloud & DevOps**, and **Linux Systems Tooling**.
+**Crystal Studio Labs** is an independent developer studio and focused engineering collective (**1–5 employees**) founded by **Shuvransu Sekhar Sahoo**. We build software across **AI/ML**, **Cybersecurity**, **Full-Stack Web & Native Apps**, **Cloud & DevOps**, and **Linux Systems Tooling**.
 
-Rather than operating purely behind closed doors or purely as an informal hobby group, we run a **hybrid model** built for both commercial reliability and open technical contribution:
+We operate a **hybrid model** designed for both commercial reliability and open technical experimentation:
 
 - **Private Core**: Dedicated private repositories for **Commissioned Engineering**, **Consulting** engagements, proprietary client deliverables, and internal lab R&D.
-- **Public Commons**: Open-source utilities, developer frameworks, cross-platform apps, and applied AI experiments published for the broader engineering community.
+- **Public Commons**: Open-source utilities, cross-platform apps, and active R&D prototypes shared with the developer community.
 
 ---
 
@@ -46,7 +46,7 @@ Every engagement and internal experiment follows the same engineering baseline:
 
 1. **Structured Scoping**: Clear architecture, deliverables, and milestone boundaries before implementation begins.
 2. **Local-First & Zero-Trust Mindset**: Minimal runtime dependencies, explicit security boundaries, and predictable deployment footprints.
-3. **Open Verification**: Public repositories ship with documented setup, reproducible builds, and clear licensing.
+3. **Transparent Maturity**: Public repositories include both shipped releases and active work-in-progress lab builds, labeled clearly below.
 
 ---
 
@@ -58,41 +58,41 @@ Every engagement and internal experiment follows the same engineering baseline:
 
 </div>
 
-### Flagship & Active Repositories
+> **Note on Project Maturity**: Not every public repository is a finished release—several are active builds, hackathon systems, or ongoing lab experiments. Statuses below reflect current maturity.
 
 #### AI / ML & Autonomous Tooling
-| Repository | Focus | Stack |
-| :--- | :--- | :--- |
-| [Argus](https://github.com/Crystal-Studio-Labs/Argus) | 3-stage AI code reviewer & architecture guardian for GitHub Actions with Mermaid topology and technical debt detection | `PowerShell` · `Gemini` · `OpenAI` |
-| [Campus-Relay](https://github.com/Crystal-Studio-Labs/Campus-Relay) | Resilient campus operations platform with offline outbox sync, QR asset dispatch, gate passes, and triage agents | `Python` |
-| [KrishiSetu-ML-Model](https://github.com/Crystal-Studio-Labs/KrishiSetu-ML-Model) | Applied machine learning models for agricultural decision support | `Python` · `ML` |
+| Repository | Focus | Status | Stack |
+| :--- | :--- | :--- | :--- |
+| [Argus](https://github.com/Crystal-Studio-Labs/Argus) | 3-stage AI code reviewer & architecture guardian for GitHub Actions with Mermaid topology and debt checks | `Active Dev` | `PowerShell` · `Gemini` · `OpenAI` |
+| [Campus-Relay](https://github.com/Crystal-Studio-Labs/Campus-Relay) | Resilient campus operations platform with offline outbox sync, QR asset dispatch, gate passes, and triage agents | `Lab R&D` | `Python` |
+| [KrishiSetu-ML-Model](https://github.com/Crystal-Studio-Labs/KrishiSetu-ML-Model) | Applied machine learning models for agricultural decision support | `Lab R&D` | `Python` · `ML` |
 
 #### Linux Utilities & Systems Infrastructure
-| Repository | Focus | Stack |
-| :--- | :--- | :--- |
-| [MenuForge](https://github.com/Crystal-Studio-Labs/MenuForge) | Universal `.desktop` entry generator & Linux launcher bridging binaries, scripts, and games with GameMode, MangoHud, Gamescope & NVIDIA Prime | `Shell` · `Linux` |
-| [crystalsystem.js](https://github.com/Crystal-Studio-Labs/crystalsystem.js) | Real-time system resource monitor for Node.js with alerts, HTTP API, CLI, and zero external dependencies | `JavaScript` · `Node.js` |
-| [crystalsystemjs-examples](https://github.com/Crystal-Studio-Labs/crystalsystemjs-examples) | Reference integrations, alert pipelines, and CLI/HTTP usage patterns for `crystalsystem.js` | `JavaScript` |
-| [Crystal-Uptime](https://github.com/Crystal-Studio-Labs/Crystal-Uptime) | Service availability and uptime monitoring utility | `JavaScript` |
+| Repository | Focus | Status | Stack |
+| :--- | :--- | :--- | :--- |
+| [MenuForge](https://github.com/Crystal-Studio-Labs/MenuForge) | Universal `.desktop` entry generator & Linux launcher bridging binaries, scripts, and games with GameMode, MangoHud, Gamescope & NVIDIA Prime | `Released` | `Shell` · `Linux` |
+| [crystalsystem.js](https://github.com/Crystal-Studio-Labs/crystalsystem.js) | Real-time system resource monitor for Node.js with alerts, HTTP API, CLI, and zero external dependencies | `Released` | `JavaScript` · `Node.js` |
+| [crystalsystemjs-examples](https://github.com/Crystal-Studio-Labs/crystalsystemjs-examples) | Reference integrations, alert pipelines, and CLI/HTTP usage patterns for `crystalsystem.js` | `Active Dev` | `JavaScript` |
+| [Crystal-Uptime](https://github.com/Crystal-Studio-Labs/Crystal-Uptime) | Service availability and uptime monitoring utility | `Lab R&D` | `JavaScript` |
 
 #### Security & Encrypted Communications
-| Repository | Focus | Stack |
-| :--- | :--- | :--- |
-| [Orion-Net](https://github.com/Crystal-Studio-Labs/Orion-Net) | Decentralized encrypted chat system with ephemeral rooms, hub-based discovery, and real-time TUI/status interfaces | `Python` · `Crypto` |
-| [Orion-Deck](https://github.com/Crystal-Studio-Labs/Orion-Deck) | Encrypted, decentralized, ephemeral chat system with rich TUI client and real-time status dashboard | `Python` · `TUI` |
-| [Crystal-Heimdall](https://github.com/Crystal-Studio-Labs/Crystal-Heimdall) | Security and access-control tooling | `TypeScript` |
-| [crystal-auth](https://github.com/Crystal-Studio-Labs/crystal-auth) | Authentication and identity primitives for studio web systems | `TypeScript` |
+| Repository | Focus | Status | Stack |
+| :--- | :--- | :--- | :--- |
+| [Orion-Net](https://github.com/Crystal-Studio-Labs/Orion-Net) | Decentralized encrypted chat system with ephemeral rooms, hub-based discovery, and real-time TUI/status interfaces | `Lab R&D` | `Python` · `Crypto` |
+| [Orion-Deck](https://github.com/Crystal-Studio-Labs/Orion-Deck) | Encrypted, decentralized, ephemeral chat system with rich TUI client and real-time status dashboard | `Lab R&D` | `Python` · `TUI` |
+| [Crystal-Heimdall](https://github.com/Crystal-Studio-Labs/Crystal-Heimdall) | Security and access-control tooling | `Active Dev` | `TypeScript` |
+| [crystal-auth](https://github.com/Crystal-Studio-Labs/crystal-auth) | Authentication and identity primitives for studio web systems | `Active Dev` | `TypeScript` |
 
 #### Cross-Platform Apps & Web Platforms
-| Repository | Focus | Stack |
-| :--- | :--- | :--- |
-| [InkMD](https://github.com/Crystal-Studio-Labs/InkMD) | Fast, local-first Markdown workspace for Web, Linux, Windows & Android with KaTeX math, Mermaid diagrams & two-way Google Drive sync | `Dart` · `Flutter 3` · `React 19` |
-| [UniRoll](https://github.com/Crystal-Studio-Labs/UniRoll) | Universal offline-first attendance register PWA with adaptive themes, flexible roll ranges, and PNG/PDF/CSV/Print exports | `JavaScript` · `PWA` |
-| [GitCraft](https://github.com/Crystal-Studio-Labs/GitCraft) | Developer workflow and repository utility | `TypeScript` |
-| [Crystal-Studio-Labs.github.io](https://github.com/Crystal-Studio-Labs/Crystal-Studio-Labs.github.io) | Official studio portal and project catalog | `TypeScript` · `React` |
+| Repository | Focus | Status | Stack |
+| :--- | :--- | :--- | :--- |
+| [InkMD](https://github.com/Crystal-Studio-Labs/InkMD) | Fast, local-first Markdown workspace for Web, Linux, Windows & Android with KaTeX math, Mermaid diagrams & two-way Google Drive sync | `Active Dev` | `Dart` · `Flutter 3` · `React 19` |
+| [UniRoll](https://github.com/Crystal-Studio-Labs/UniRoll) | Universal offline-first attendance register PWA with adaptive themes, flexible roll ranges, and PNG/PDF/CSV/Print exports | `Released` | `JavaScript` · `PWA` |
+| [GitCraft](https://github.com/Crystal-Studio-Labs/GitCraft) | Developer workflow and repository utility | `Lab R&D` | `TypeScript` |
+| [Crystal-Studio-Labs.github.io](https://github.com/Crystal-Studio-Labs/Crystal-Studio-Labs.github.io) | Official studio portal and project catalog | `Released` | `TypeScript` · `React` |
 
 <details>
-<summary><b>Quickstart: Try a Flagship CLI / Package</b></summary>
+<summary><b>Quickstart: Try a Released CLI / Package</b></summary>
 
 ```bash
 # Monitor Node.js & host resources with zero dependencies
@@ -109,27 +109,17 @@ cd MenuForge && ./install.sh
 
 ![Divider](./divider-pulse.svg)
 
-## Engineering Stack
+## Engineering Stack & Principles
 
 <div align="center">
 
 ![Core Stack](./stack-card.svg)
 
-</div>
-
----
-
-## Core Collective & Activity
-
-<div align="center">
-
-![Core Team](./team-card.svg)
+![Engineering Principles](./principles-card.svg)
 
 ![Studio Activity](./activity-card.svg)
 
 </div>
-
-> **Privacy Note**: Individual member identities and internal engineering workflows are maintained strictly inside our private organization space.
 
 ---
 
