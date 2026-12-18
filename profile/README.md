@@ -16,26 +16,11 @@
 
 ---
 
-### Core Team
+### Studio Core & Engineering
 
 <div align="center">
 
 ![Core Team](./team-card.svg)
-
-</div>
-
-| Member | Role | GitHub | Links |
-| :--- | :--- | :--- | :--- |
-| **Shuvransu Sekhar Sahoo** | Founder · AI/ML & Systems | [@SahooShuvranshu](https://github.com/SahooShuvranshu) | [LinkedIn](https://www.linkedin.com/in/shuvransu-sekhar-sahoo/) · [Portfolio](https://sahooshuvranshu.is-a.dev) |
-| **Snehal Kumar Moharana** | Core Member · Full Stack & AI/ML | [@SnehalMoharana](https://github.com/SnehalMoharana) | — |
-| **Pruthiraj Lenka** | Core Member · Core Engineering | [@Pruthiraj2007](https://github.com/Pruthiraj2007) | — |
-| **Subhankar Mohapatra** | Core Member · Core Engineering | [@Subhankar101](https://github.com/Subhankar101) | — |
-
----
-
-### Engineering Stack & Studio Pulse
-
-<div align="center">
 
 ![Core Stack](./stack-card.svg)
 
@@ -52,3 +37,10 @@ We partner with organizations and teams on end-to-end software delivery across *
 - **Main Portal**: [crystal-studio-labs.github.io](https://crystal-studio-labs.github.io/)
 - **Scope & Quote Requests**: [crystal-studio-labs.github.io/#/connect](https://crystal-studio-labs.github.io/#/connect)
 - **Direct Email**: `connect.crystalstudio@gmail.com`
+
+---
+
+### Founder
+
+**Shuvransu Sekhar Sahoo** — AI/ML Student & Systems Builder  
+[GitHub](https://github.com/SahooShuvranshu) · [LinkedIn](https://www.linkedin.com/in/shuvransu-sekhar-sahoo/) · [Portfolio](https://sahooshuvranshu.is-a.dev)
