@@ -61,8 +61,8 @@
     <rect x="1" y="1" width="211" height="114" rx="17" fill="rgba(14,15,20,0.78)"/>
     <rect class="glint" x="1" y="1" width="211" height="114" rx="17" stroke="url(#glintGrad)" stroke-width="1.2"/>
     <text x="20" y="28" fill="rgba(255,255,255,0.50)" font-family="'SF Mono', ui-monospace, monospace" font-size="10" font-weight="700" letter-spacing="1">ENGAGEMENT</text>
-    <text x="20" y="64" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="24" font-weight="800">Consulting</text>
-    <text x="20" y="84" fill="#93C5FD" font-family="'SF Mono', ui-monospace, monospace" font-size="10.5">Milestone Delivery</text>
+    <text x="20" y="64" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="22" font-weight="800">Open for Work</text>
+    <text x="20" y="84" fill="#93C5FD" font-family="'SF Mono', ui-monospace, monospace" font-size="10">Commissioned &amp; Consulting</text>
     <rect x="20" y="96" width="173" height="4" rx="2" fill="rgba(255,255,255,0.08)"/>
     <rect class="bar" x="20" y="96" width="150" height="4" rx="2" fill="#60A5FA"/>
   </g>

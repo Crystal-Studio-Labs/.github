@@ -95,10 +95,10 @@
   <line x1="21" y1="62" x2="879" y2="62" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
 
   <!-- Top-Right Status Pill (No member count exposed) -->
-  <g transform="translate(686, 30)">
-    <rect x="0" y="0" width="170" height="24" rx="12" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.18)" stroke-width="1"/>
+  <g transform="translate(676, 30)">
+    <rect x="0" y="0" width="180" height="24" rx="12" fill="rgba(96,165,250,0.10)" stroke="rgba(96,165,250,0.38)" stroke-width="1"/>
     <circle class="dot-pulse" cx="14" cy="12" r="3.4" fill="#60A5FA"/>
-    <text x="26" y="15.5" fill="rgba(255,255,255,0.88)" font-family="'SF Mono', ui-monospace, monospace" font-size="10" font-weight="600" letter-spacing="0.6">STUDIO // 1–5 TEAM</text>
+    <text x="26" y="15.5" fill="#E0F2FE" font-family="'SF Mono', ui-monospace, monospace" font-size="10" font-weight="700" letter-spacing="0.6">OPEN FOR WORK // 1–5</text>
   </g>
 
   <!-- Refractive Prism Logo (Nested for browser transform safety) -->

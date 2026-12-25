@@ -6,7 +6,7 @@
 
 [![Website](https://img.shields.io/badge/Website-crystal--studio--labs.github.io-030407?style=for-the-badge&logo=googlechrome&logoColor=white)](https://crystal-studio-labs.github.io/)
 [![GitHub](https://img.shields.io/badge/GitHub-Crystal--Studio--Labs-030407?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Crystal-Studio-Labs)
-[![Commissioned Work](https://img.shields.io/badge/Services-Commissioned_Engineering-030407?style=for-the-badge&logo=vercel&logoColor=60A5FA)](https://crystal-studio-labs.github.io/#/connect)
+[![Open for Work](https://img.shields.io/badge/Status-Open_for_Work-030407?style=for-the-badge&logo=vercel&logoColor=60A5FA)](https://crystal-studio-labs.github.io/#/connect)
 [![Email](https://img.shields.io/badge/Email-connect.crystalstudio%40gmail.com-030407?style=for-the-badge&logo=gmail&logoColor=A855F7)](mailto:connect.crystalstudio@gmail.com)
 
 <br/>
@@ -125,7 +125,7 @@ cd MenuForge && ./install.sh
 
 ## Commissioned Engineering & Consulting
 
-We partner with organizations and teams on end-to-end software delivery across **AI/ML**, **Cybersecurity**, **Web & DevOps**, **Cloud**, and **Linux Utilities**—with structured scoping, milestone execution, and formal invoicing.
+**We are currently open for work.** We partner with organizations and teams on end-to-end **Commissioned Engineering** and **Consulting** across **AI/ML**, **Cybersecurity**, **Web & DevOps**, **Cloud**, and **Linux Utilities**—with structured scoping, milestone execution, and formal invoicing.
 
 - **Main Portal**: [crystal-studio-labs.github.io](https://crystal-studio-labs.github.io/)
 - **Scope & Quote Requests**: [crystal-studio-labs.github.io/#/connect](https://crystal-studio-labs.github.io/#/connect)
